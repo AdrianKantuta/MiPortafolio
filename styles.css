@@ -1,0 +1,134 @@
+
+/* Estilos Globales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    color: #f8fafc;
+    line-height: 1.6;
+    padding-top: 70px;
+}
+
+/* Navegación Fija */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #1e293b;
+    border-bottom: 1px solid #334155;
+    padding: 1rem 2rem;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+nav h2 {
+    color: #38bdf8;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Secciones Generales */
+section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+    border-bottom: 1px solid #1e293b;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #f8fafc;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: #38bdf8;
+}
+
+/* Tarjeta de Proyecto */
+.proyecto-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-top: 1rem;
+}
+
+.proyecto-card h3 {
+    color: #f1f5f9;
+    margin-bottom: 0.5rem;
+}
+
+.proyecto-card p {
+    color: #94a3b8;
+    margin-bottom: 0.8rem;
+}
+
+.proyecto-card a {
+    display: inline-block;
+    background-color: #0284c7;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+.proyecto-card a:hover {
+    background-color: #0369a1;
+}
+
+/* Tecnologías */
+#tecnologias ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+}
+
+#tecnologias li {
+    background-color: #1e293b;
+    border: 1px solid #38bdf8;
+    color: #38bdf8;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+/* Pie de Página */
+footer {
+    text-align: center;
+    padding: 2rem;
+    color: #64748b;
+    font-size: 0.9rem;
+}

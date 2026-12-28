@@ -7,11 +7,11 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Encabezado / Navegación -->
-    <header>
-        <nav>
-            <h2>Adrian Jose Kantuta Torrico</h2>
-            <ul>
+    <!-- Encabezado y navegación principal -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Navegación principal">
+            <a class="brand" href="#inicio">Adrian Jose Kantuta Torrico</a>
+            <ul class="nav-links">
                 <li><a href="#sobre-mi">Sobre mí</a></li>
                 <li><a href="#proyectos">Proyectos</a></li>
                 <li><a href="#tecnologias">Tecnologías</a></li>
@@ -20,42 +20,80 @@
         </nav>
     </header>
 
-    <!-- Sección 1: Portada y Sobre Mí -->
-    <section id="sobre-mi">
-        <h1>¡Hola! Este es mi portafoilio</h1>
-        <p>Desarrollador Full Stack Jr. apasionado por el desarrollo web, la lógica de programación y la resolución de problemas.</p>
-    </section>
+    <main>
+        <!-- Portada principal -->
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <p class="eyebrow">Portfolio / Desarrollador</p>
+                <h1>Hola, soy Adrián.</h1>
+                <p class="hero-description">Explorá mis proyectos, las tecnologías que utilizo y conocé un poco más sobre mi trabajo como desarrollador.</p>
+                <a class="primary-button" href="#proyectos">Ver mis proyectos</a>
+            </div>
+        </section>
 
-    <!-- Sección 2: Proyectos -->
-    <section id="proyectos">
-        <h2>Mis Proyectos</h2>
-        <div class="proyecto-card">
-            <h3>PolePosition - KartingRev</h3>
-            <p>Motor de lógica de negocio para la gestión autónoma de turnos de karting, validación de stock en pista e integración impositiva con IVA.</p>
-            <p><strong>Tecnologías usadas:</strong> JavaScript (Node.js), Git, GitHub.</p>
-            <a href="https://github.com/AdrianKantuta/pescar-proyecto-integrador-individual" target="_blank">Ver código en GitHub</a>
-        </div>
-    </section>
+        <!-- Información personal -->
+        <section class="section" id="sobre-mi">
+            <div class="section-heading">
+                <p class="section-label">01 / Perfil</p>
+                <h2>Sobre mí</h2>
+            </div>
+            <div class="about-card">
+                <p>Estudiante de la capacitación en Programación Full Stack de la Fundación Pescar, con interés en crear soluciones web claras, funcionales y orientadas al usuario.</p>
+            </div>
+        </section>
 
-    <!-- Sección 3: Tecnologías -->
-    <section id="tecnologias">
-        <h2>Tecnologías & Herramientas</h2>
-        <ul>
-            <li>HTML5 & CSS3</li>
-            <li>JavaScript (ES6+)</li>
-            <li>Git & GitHub</li>
-            <li>Node.js</li>
-        </ul>
-    </section>
+        <!-- Proyectos -->
+        <section class="section" id="proyectos">
+            <div class="section-heading">
+                <p class="section-label">02 / Trabajo</p>
+                <h2>Mis proyectos</h2>
+            </div>
+            <article class="project-card">
+                <div class="project-info">
+                    <p class="project-type">Proyecto integrador</p>
+                    <h3>PolePosition - KartingRev</h3>
+                    <p>Motor de lógica de negocio para la gestión autónoma de turnos de karting, validación de stock en pista e integración impositiva con IVA.</p>
+                    <ul class="project-highlights" aria-label="Características y tecnologías del proyecto">
+                        <li>JavaScript</li>
+                        <li>Node.js</li>
+                        <li>Gestión de turnos</li>
+                        <li>Validación de stock</li>
+                        <li>Git y GitHub</li>
+                    </ul>
+                    <a class="project-link" href="https://github.com/AdrianKantuta/pescar-proyecto-integrador-individual" target="_blank" rel="noopener noreferrer">Ver código en GitHub</a>
+                </div>
+            </article>
+        </section>
 
-    <!-- Sección 4: Contacto -->
-    <section id="contacto">
-        <h2>Contacto</h2>
-        <p>¿Querés comunicarte conmigo o revisar mi perfil profesional?</p>
-        <p>Linkedin: <a href="www.linkedin.com/in/adrian-jose-kantuta-torrico" target="_blank">Adrian Jose Kantuta Torrico</a></p>
-    </section>
+        <!-- Tecnologías y herramientas -->
+        <section class="section" id="tecnologias">
+            <div class="section-heading">
+                <p class="section-label">03 / Herramientas</p>
+                <h2>Tecnologías</h2>
+            </div>
+            <ul class="tech-list">
+                <li>HTML5 &amp; CSS3</li>
+                <li>JavaScript (ES6+)</li>
+                <li>Git &amp; GitHub</li>
+                <li>Node.js</li>
+            </ul>
+        </section>
 
-    <footer>
+        <!-- Datos de contacto -->
+        <section class="section contact-section" id="contacto">
+            <div class="section-heading">
+                <p class="section-label">04 / Contacto</p>
+                <h2>Hablemos</h2>
+            </div>
+            <p>¿Querés comunicarte conmigo o revisar mi perfil profesional?</p>
+             <a class="primary-button" href="https://www.linkedin.com/in/adrian-jose-kantuta-torrico" target="_blank" rel="noopener noreferrer">
+                Mi LinkedIn
+            </a>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="site-footer">
         <p>&copy; 2026 Adrián - Todos los derechos reservados.</p>
     </footer>
 </body>
