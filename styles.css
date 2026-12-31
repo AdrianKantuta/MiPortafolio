@@ -211,3 +211,177 @@ h1 span {
   border-top: 1px solid var(--borde-sutil);
   scroll-margin-top: 5rem;
 }
+.secciones-titulo {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.etiqueta-seccion {
+  color: var(--color-turquesa);
+  font-family: var(--fuente-codigo);
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+h2 {
+  font-family: var(--fuente-codigo);
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  margin: 0;
+  letter-spacing: -0.045em;
+}
+/* Trajeta de sobre mi*/
+.mi-carta {
+  max-width: 850px;
+  padding: 32px;
+  border: 1px solid var(--borde-sutil);
+  border-radius: 4px 16px 16px 4px;
+  background: linear-gradient( 120deg, rgba(17, 27, 48, 0.94), rgba(17, 27, 48, 0.65)
+  );
+  box-shadow: 0 16px 45px rgba(0, 0, 0, 0.12);
+}
+.mi-carta p {
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: var(--texto-suave);
+}
+.mi-carta p:last-child {
+  margin-bottom: 0;
+}
+/*Las Tarjetas de los proyectos*/
+.tarjeta-proyecto {
+  display: flex;
+  max-width: 850px;
+  padding: 40px;
+  border: 1px solid var(--borde-sutil);
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(17, 27, 48, 0.98), rgba(22, 31, 54, 0.8)
+  );
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.18);
+  transition:
+    transform 0.2s,
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+/*le da el efecto */
+.tarjeta-proyecto:hover {
+  transform: translateY(-5px);
+  border-color: rgba(66, 232, 210, 0.45);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.26);
+}
+.info-proyecto {
+  max-width: 650px;
+}
+
+.tipo-proyecto {
+  color: var(--color-turquesa);
+  font-family: var(--fuente-codigo);
+  font-size: 0.78rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.tarjeta-proyecto h3 {
+  font-family: var(--fuente-codigo);
+  font-size: clamp(1.6rem, 4vw, 2.5rem);
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.descripcion-proyecto {
+  color: var(--texto-suave);
+  font-size: 15px;
+  margin-bottom: 24px;
+}
+/*Lista de caracteristacas para la plantilla*/
+.caracteristicas-proyecto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 25px 0;
+}
+
+.caracteristicas-proyecto li {
+  background: rgba(66, 232, 210, 0.06);
+  color: var(--texto-principal);
+  border: 1px solid var(--borde-sutil);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-family: var(--fuente-codigo);
+  font-size: 0.78rem;
+}
+
+/*Repositor con desplazamiento de la flecha*/
+.enlace-proyecto {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-turquesa);
+  font-family: var(--fuente-codigo);
+  font-weight: bold;
+  font-size: 14px;
+  text-decoration: none;
+  transition:
+    color 0.2s,
+    gap 0.2s;
+}
+.enlace-proyecto:hover {
+  color: #a2fff0;
+  gap: 12px;
+}
+
+.lista-tecnologias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.lista-tecnologias li {
+  padding: 12px 18px;
+  background: rgba(66, 232, 210, 0.06);
+  color: var(--texto-principal);
+  border: 1px solid var(--borde-sutil);
+  border-radius: 25px;
+  font-family: var(--fuente-codigo);
+  font-size: 0.9rem;
+  font-weight: bold;
+  transition:
+    transform 0.2s,
+    border-color 0.2s,
+    background-color 0.2s;
+}
+
+.lista-tecnologias li:hover {
+  transform: translateY(-4px);
+  border-color: rgba(167, 139, 250, 0.65);
+  background-color: rgba(167, 139, 250, 0.12);
+}
+
+/* Seccion de contactos*/
+.contacto-descripcion {
+  max-width: 650px;
+  margin-bottom: 28px;
+  color: var(--texto-suave);
+  font-size: 1.1rem;
+}
+
+.pie-pagina {
+  width: 100%;
+  padding: 24px 20px;
+  border-top: 1px solid var(--borde-sutil);
+  background: rgba(15, 23, 42, 0.72);
+  text-align: center;
+}
+
+.pie-pagina p {
+  margin: 0;
+  color: var(--texto-suave);
+  font-family: var(--fuente-codigo);
+  font-size: 0.8rem;
+}
