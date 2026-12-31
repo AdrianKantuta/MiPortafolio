@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Adrian Jose Kantuta Torrico | Portfolio Developer</title>
+    <title>MiPortfolio Developer</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <!-- Encabezado y navegación principal -->
-    <header class="site-header">
-        <nav class="navbar" aria-label="Navegación principal">
-            <a class="brand" href="#inicio">Adrian Jose Kantuta Torrico</a>
-            <ul class="nav-links">
+    <header class="contenedor">
+        <nav class="encabezado">
+            <a class="marca" href="#inicio">Adrian.dev</a>
+            <ul class="menu-lista">
                 <li><a href="#sobre-mi">Sobre mí</a></li>
                 <li><a href="#proyectos">Proyectos</a></li>
                 <li><a href="#tecnologias">Tecnologías</a></li>
@@ -25,53 +25,68 @@
         <section class="hero" id="inicio">
             <div class="hero-content">
                 <p class="eyebrow">Portfolio / Desarrollador</p>
-                <h1>Hola, soy Adrián.</h1>
-                <p class="hero-description">Explorá mis proyectos, las tecnologías que utilizo y conocé un poco más sobre mi trabajo como desarrollador.</p>
-                <a class="primary-button" href="#proyectos">Ver mis proyectos</a>
+                <h1 id="titulo-principal"><span>Adrian Jose Kantuta Torrico</span></h1>
+                <p class="descripcion">
+                    Soy un desarrollador full stack junior apasionado por crear aplicaciones web interactivas,
+                    funcionales y modernas.</p>
+                <a class="primer-boton" href="#proyectos">Ver mis proyectos<span>↓</span></a>
             </div>
         </section>
 
         <!-- Información personal -->
-        <section class="section" id="sobre-mi">
-            <div class="section-heading">
-                <p class="section-label">01 / Perfil</p>
+        <section class="mi-seccion" id="sobre-mi">
+            <div class="secciones-titulo">
+                <p class="etiqueta-seccion">01</p>
                 <h2>Sobre mí</h2>
             </div>
-            <div class="about-card">
-                <p>Estudiante de la capacitación en Programación Full Stack de la Fundación Pescar, con interés en crear soluciones web claras, funcionales y orientadas al usuario.</p>
+            <div class="mi-carta">
+                <p>Soy un desarrollador full stack junior con experiencia en tecnologías web modernas.
+                    Me apasiona crear aplicaciones web interactivas y funcionales, y siempre estoy buscando aprender
+                    nuevas habilidades y mejorar mis conocimientos.
+                </p>
+                <p>
+                    Mi objetivo es contribuir al desarrollo de proyectos innovadores y trabajar en equipo
+                    para lograr resultados excepcionales.
+                </p>
             </div>
         </section>
 
         <!-- Proyectos -->
-        <section class="section" id="proyectos">
-            <div class="section-heading">
-                <p class="section-label">02 / Trabajo</p>
+        <section class="mi-seccion" id="proyectos">
+            <div class="secciones-titulo">
+                <p class="etiqueta-seccion">02</p>
                 <h2>Mis proyectos</h2>
             </div>
-            <article class="project-card">
-                <div class="project-info">
-                    <p class="project-type">Proyecto integrador</p>
+            <article class="tarjeta-proyecto">
+                <div class="info-proyecto">
+                    <p class="tipo-proyecto">Proyecto integrador</p>
                     <h3>PolePosition - KartingRev</h3>
-                    <p>Motor de lógica de negocio para la gestión autónoma de turnos de karting, validación de stock en pista e integración impositiva con IVA.</p>
-                    <ul class="project-highlights" aria-label="Características y tecnologías del proyecto">
+                    <p class="descripcion-proyecto">
+                        Motor de lógica comercial diseñado para gestionar la reserva de tandas de karting.
+                        Permite controlar el stock disponible y calcular automáticamente importes con IVA,
+                        ayudando a organizar turnos y evitar reservas no disponibles.
+                    </p>
+                    <ul class="caracteristicas-proyecto">
                         <li>JavaScript</li>
                         <li>Node.js</li>
                         <li>Gestión de turnos</li>
                         <li>Validación de stock</li>
                         <li>Git y GitHub</li>
                     </ul>
-                    <a class="project-link" href="https://github.com/AdrianKantuta/pescar-proyecto-integrador-individual" target="_blank" rel="noopener noreferrer">Ver código en GitHub</a>
+                    <a class="enlace-proyecto" href="https://github.com/AdrianKantuta/pescar-proyecto-integrador-individual" target="_blank" rel="noopener">
+                        Ver repositorio en GitHub <span>↗</span>
+                    </a>
                 </div>
             </article>
         </section>
 
         <!-- Tecnologías y herramientas -->
-        <section class="section" id="tecnologias">
-            <div class="section-heading">
-                <p class="section-label">03 / Herramientas</p>
+        <section class="mi-seccion" id="tecnologias">
+            <div class="secciones-titulo">
+                <p class="etiqueta-seccion">03</p>
                 <h2>Tecnologías</h2>
             </div>
-            <ul class="tech-list">
+            <ul class="lista-tecnologias">
                 <li>HTML5 &amp; CSS3</li>
                 <li>JavaScript (ES6+)</li>
                 <li>Git &amp; GitHub</li>
@@ -80,20 +95,20 @@
         </section>
 
         <!-- Datos de contacto -->
-        <section class="section contact-section" id="contacto">
-            <div class="section-heading">
-                <p class="section-label">04 / Contacto</p>
-                <h2>Hablemos</h2>
+        <section class="mi-seccion contacto-seccion" id="contacto">
+            <div class="secciones-titulo">
+                <p class="etiqueta-seccion">04</p>
+                <h2>Contacto</h2>
             </div>
             <p>¿Querés comunicarte conmigo o revisar mi perfil profesional?</p>
-             <a class="primary-button" href="https://www.linkedin.com/in/adrian-jose-kantuta-torrico" target="_blank" rel="noopener noreferrer">
+             <a class="primer-boton" href="https://www.linkedin.com/in/adrian-jose-kantuta-torrico" target="_blank" rel="noopener noreferrer">
                 Mi LinkedIn
             </a>
         </section>
     </main>
 
     <!-- Pie de página -->
-    <footer class="site-footer">
+    <footer class="pie-pagina">
         <p>&copy; 2026 Adrián - Todos los derechos reservados.</p>
     </footer>
 </body>
