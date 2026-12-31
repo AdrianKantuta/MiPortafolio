@@ -130,3 +130,84 @@ body::before {
   z-index: 1;
   max-width: 760px;
 }
+/* Subtítulo pequeño con la flecha turquesa/violeta */
+.eyebrow {
+  color: var(--color-turquesa);
+  font-family: var(--fuente-codigo);
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+.eyebrow span {
+  color: var(--color-violeta);
+}
+/* Título principal con degradado en el nombre */
+h1 {
+  font-family: var(--fuente-codigo);
+  font-size: clamp(3rem, 8vw, 5.5rem); /*altera el tamaño del texto*/
+  line-height: 1.12; /*espacio de renglones*/
+  margin-top: 0;
+  margin-bottom: 24px;
+  letter-spacing: -0.045em;
+}
+/*para personalizar el nombre*/
+h1 span {
+  background: linear-gradient(110deg,var(--color-turquesa),var(--color-violeta)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+/* Párrafo descriptivo de la portada */
+.descripcion {
+  color: var(--texto-suave);
+  font-size: clamp(1.05rem, 2vw, 1.2rem);
+  max-width: 650px;
+  margin-bottom: 36px;
+}
+/* Botón principal brillante */
+.primer-boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 50px;
+  padding: 12px 24px;
+  border-radius: 10px;
+  background: linear-gradient(110deg, var(--color-turquesa), #8cf5d8);
+  box-shadow: 0 8px 28px rgba(0, 231, 200, 0.16);
+  color: #07131b;
+  font-family: var(--fuente-codigo);
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+.primer-boton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(66, 232, 210, 0.3);
+}
+/* Animación de flotación del círculo decorativo */
+@keyframes brillo-orbita {
+  from {
+    transform: translateY(-12px) scale(0.96);
+    opacity: 0.65;
+  }
+  to {
+    transform: translateY(12px) scale(1.04);
+    opacity: 1;
+  }
+}
+/* Estructura general de las secciones y títulos */
+.mi-seccion {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  min-height: 65vh;
+  padding: 104px 0;
+  border-top: 1px solid var(--borde-sutil);
+  scroll-margin-top: 5rem;
+}
