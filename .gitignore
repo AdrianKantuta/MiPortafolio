@@ -1,0 +1,6 @@
+#Sistema operativo
+.DS\_Store 
+Thumbs.db
+
+node_modules/
+.vscode/
