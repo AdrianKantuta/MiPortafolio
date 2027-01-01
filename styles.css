@@ -135,15 +135,16 @@ body::before {
   position: absolute;
   top: 25%;
   right: 5%;
-  width: clamp(180px, 30vw, 360px);
+  width: clamp(200px, 30vw, 360px);
   aspect-ratio: 1;
-  border: 1px solid rgba(66, 232, 210, 0.14);
+  border: 2px solid var(--color-turquesa);
   border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    rgba(66, 232, 210, 0.09),
-    transparent 68%
-  );
+  box-shadow: 0 0 25px rgba(66, 232, 210, 0.3);
+  /*parte de la imagen*/
+  background-image: url(imagen/perfil1.png);
+  background-size: cover;
+  background-position: center; 
+
   content: "";
   pointer-events: none;
   animation: brillo-orbita 8s ease-in-out infinite alternate;
