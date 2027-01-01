@@ -93,8 +93,7 @@ body::before {
 .marca {
   color: var(--color-turquesa);
   font-family: var(--fuente-codigo);
-  font-weight: bold;
-  font-size: 19px;
+  font-weight: 700;
   text-decoration: none;
 }
 .menu-lista {
